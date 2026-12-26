@@ -4,9 +4,9 @@
 
 This is an early test version (0.9.1).
 
-[![Watch the Keeping Up trailer](media/trailer.jpg)](https://github.com/squirion/keeping-up-downloads/blob/main/media/trailer.mp4)
+[![Download the Keeping Up trailer](media/trailer.jpg)](https://github.com/squirion/keeping-up-downloads/raw/main/media/trailer.mp4)
 
-**[Watch the trailer](https://github.com/squirion/keeping-up-downloads/blob/main/media/trailer.mp4)** (59 seconds, with sound) or [download it in 1080p](https://github.com/squirion/keeping-up-downloads/releases/download/v0.9.1/keeping-up-trailer-1080p.mp4).
+**[Download the trailer](https://github.com/squirion/keeping-up-downloads/raw/main/media/trailer.mp4)** (59 seconds, 9 MB) or get the [1080p version](https://github.com/squirion/keeping-up-downloads/releases/download/v0.9.1/keeping-up-trailer-1080p.mp4) (47 MB).
 
 ## Download
 
