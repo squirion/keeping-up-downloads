@@ -9,7 +9,7 @@ This is an early test version (0.9.1).
 | | File | Size |
 |---|---|---|
 | **Windows** | [KeepingUp-0.9.1-windows.zip](https://github.com/squirion/keeping-up-downloads/releases/download/v0.9.1/KeepingUp-0.9.1-windows.zip) | about 430 MB |
-| **Mac** (Intel or Apple silicon) | [KeepingUp-0.9.1-mac.zip](https://github.com/squirion/keeping-up-downloads/releases/download/v0.9.1/KeepingUp-0.9.1-mac.zip) | about 440 MB |
+| **Mac** (macOS 11 or later, Intel or Apple silicon) | [KeepingUp-0.9.1-mac.zip](https://github.com/squirion/keeping-up-downloads/releases/download/v0.9.1/KeepingUp-0.9.1-mac.zip) | about 440 MB |
 | **Android** (6.0 or later, 64-bit) | [KeepingUp-0.9.1-android.apk](https://github.com/squirion/keeping-up-downloads/releases/download/v0.9.1/KeepingUp-0.9.1-android.apk) | about 430 MB |
 
 Everyone in an online game needs the same version. Windows, Mac and Android players can play together.
